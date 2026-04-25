@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SpeakLanguages</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #060a10;
+      color: #c8d8e8;
+      line-height: 1.75;
+      padding: 0 16px 80px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      padding: 56px 0 40px;
+      border-bottom: 1px solid #1a2d42;
+      margin-bottom: 40px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(200, 169, 110, 0.12);
+      color: #c8a96e;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 100px;
+      border: 1px solid rgba(200, 169, 110, 0.3);
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      color: #f0ebe3;
+      margin-bottom: 8px;
+    }
+
+    .meta {
+      font-size: 13px;
+      color: #3a5a7a;
+    }
+
+    .lang-switch {
+      margin-top: 16px;
+      display: flex;
+      gap: 10px;
+    }
+
+    .lang-btn {
+      background: #0a1220;
+      border: 1px solid #1a2d42;
+      color: #7ea7d8;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 14px;
+      border-radius: 100px;
+      cursor: pointer;
+      transition: all 0.2s;
+      text-decoration: none;
+    }
+    .lang-btn.active, .lang-btn:hover {
+      background: rgba(126, 167, 216, 0.12);
+      border-color: rgba(126, 167, 216, 0.4);
+      color: #b8d4f0;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #f0ebe3;
+      margin-bottom: 12px;
+      padding-left: 14px;
+      border-left: 3px solid #c8a96e;
+    }
+
+    p { margin-bottom: 12px; font-size: 15px; }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 12px;
+    }
+
+    ul li {
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+
+    .card {
+      background: #0a1220;
+      border: 1px solid #1a2d42;
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 12px;
+    }
+
+    .card-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: #f0ebe3;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-title .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .dot-green  { background: #7bc59a; }
+    .dot-yellow { background: #c8a96e; }
+    .dot-blue   { background: #7ea7d8; }
+    .dot-red    { background: #e87c4e; }
+
+    .card p { font-size: 14px; color: #8aadcc; margin: 0; }
+
+    .highlight {
+      background: rgba(123, 197, 154, 0.08);
+      border: 1px solid rgba(123, 197, 154, 0.25);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+    }
+
+    .highlight p { color: #7bc59a; font-size: 14px; font-weight: 500; margin: 0; }
+
+    a { color: #c8a96e; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    th {
+      background: #0a1220;
+      color: #7ea7d8;
+      font-weight: 600;
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 1px solid #1a2d42;
+    }
+
+    td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #0f1c2e;
+      color: #a0b8cc;
+      vertical-align: top;
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    .lang-section { display: none; }
+    .lang-section.visible { display: block; }
+
+    footer {
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid #1a2d42;
+      font-size: 13px;
+      color: #3a5a7a;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="badge">Legal</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">SpeakLanguages · Ultimo aggiornamento: 25 aprile 2026</p>
+    <div class="lang-switch">
+      <a class="lang-btn active" onclick="switchLang('it')" href="#">🇮🇹 Italiano</a>
+      <a class="lang-btn" onclick="switchLang('en')" href="#">🇬🇧 English</a>
+    </div>
+  </header>
+
+  <!-- ==================== ITALIANO ==================== -->
+  <div id="lang-it" class="lang-section visible">
+
+    <div class="highlight">
+      <p>📍 In sintesi: SpeakLanguages non raccoglie, non vende e non condivide i tuoi dati personali con terze parti a scopo di marketing. La tua voce viene usata solo per la trascrizione e poi eliminata. I tuoi progressi sono salvati solo sul tuo dispositivo.</p>
+    </div>
+
+    <section>
+      <h2>1. Titolare del trattamento</h2>
+      <p>Il titolare del trattamento dei dati è:</p>
+      <div class="card">
+        <div class="card-title"><span class="dot dot-blue"></span>Emiliano Scanzani</div>
+        <p>Email: <a href="mailto:support@speaklanguages.app">support@speaklanguages.app</a></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Dati raccolti e come vengono usati</h2>
+
+      <div class="card">
+        <div class="card-title"><span class="dot dot-red"></span>Voce e audio</div>
+        <p>Quando premi il microfono, l'app registra la tua voce in un file audio temporaneo. Il file viene inviato al servizio di trascrizione (Groq Whisper) per convertire il parlato in testo. Dopo la trascrizione, il file audio viene <strong>eliminato automaticamente</strong> dal dispositivo. La voce non viene mai memorizzata su server nostri.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span class="dot dot-yellow"></span>Messaggi di conversazione</div>
+        <p>I messaggi che scrivi o che il coach AI James ti invia vengono inviati a Groq (servizio AI) per generare le risposte. Le conversazioni vengono salvate <strong>localmente sul tuo dispositivo</strong> in forma cifrata (Data Protection di iOS). Non vengono caricati su alcun server esterno.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span class="dot dot-blue"></span>Sintesi vocale (solo Premium)</div>
+        <p>Se sei abbonato Premium, le risposte di James vengono inviate a OpenAI per la generazione della voce sintetica. Il testo viene elaborato in tempo reale e non viene memorizzato da OpenAI secondo i loro termini di servizio.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span class="dot dot-green"></span>Dati di utilizzo locali</div>
+        <p>L'app salva localmente sul tuo dispositivo: nome, livello di inglese, streak di giorni, parole imparate, correzioni grammaticali e preferenze (velocità audio, orari notifiche). Questi dati non vengono mai trasmessi fuori dal dispositivo.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span class="dot dot-green"></span>Acquisti in-app</div>
+        <p>Gli abbonamenti Premium sono gestiti interamente da Apple tramite App Store. Non riceviamo né memorizziamo dati di pagamento. Per i tuoi acquisti si applicano le <a href="https://www.apple.com/it/legal/privacy/it-ww/" target="_blank">politiche sulla privacy di Apple</a>.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Servizi terzi utilizzati</h2>
+      <table>
+        <tr>
+          <th>Servizio</th>
+          <th>Scopo</th>
+          <th>Dati trasmessi</th>
+          <th>Privacy Policy</th>
+        </tr>
+        <tr>
+          <td><strong>Groq</strong></td>
+          <td>Trascrizione vocale (Whisper) e risposte AI (LLaMA)</td>
+          <td>Audio registrazioni, testo conversazioni</td>
+          <td><a href="https://groq.com/privacy-policy/" target="_blank">groq.com/privacy-policy</a></td>
+        </tr>
+        <tr>
+          <td><strong>OpenAI</strong></td>
+          <td>Sintesi vocale TTS (solo Premium)</td>
+          <td>Testo delle risposte di James</td>
+          <td><a href="https://openai.com/policies/privacy-policy" target="_blank">openai.com/policies/privacy-policy</a></td>
+        </tr>
+        <tr>
+          <td><strong>Apple StoreKit</strong></td>
+          <td>Gestione abbonamenti</td>
+          <td>Nessuno (gestito da Apple)</td>
+          <td><a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>4. Permessi richiesti</h2>
+
+      <div class="card">
+        <div class="card-title"><span class="dot dot-red"></span>Microfono</div>
+        <p>Richiesto per registrare la tua voce durante le conversazioni. Puoi revocare il permesso in qualsiasi momento da Impostazioni iOS → Privacy → Microfono → SpeakLanguages.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span class="dot dot-blue"></span>Notifiche</div>
+        <p>Opzionali. Usi solo se attivi i promemoria di studio. Puoi disattivarle da Impostazioni iOS → Notifiche → SpeakLanguages.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Conservazione e cancellazione dei dati</h2>
+      <ul>
+        <li><strong>File audio:</strong> eliminato immediatamente dopo la trascrizione.</li>
+        <li><strong>Conversazioni e progressi:</strong> salvati localmente fino a quando non esegui il reset dall'app o disinstalli SpeakLanguages.</li>
+        <li><strong>Dati presso Groq/OpenAI:</strong> soggetti alle rispettive politiche di data retention. Groq non usa i tuoi dati per addestrare modelli per impostazione predefinita.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Sicurezza</h2>
+      <p>I dati locali sono protetti dalla crittografia hardware di iOS (NSFileProtectionComplete): quando il dispositivo è bloccato, i dati non sono accessibili. La comunicazione con Groq e OpenAI avviene tramite connessioni HTTPS cifrate.</p>
+    </section>
+
+    <section>
+      <h2>7. Minori</h2>
+      <p>SpeakLanguages non è destinata a bambini di età inferiore ai 13 anni. Non raccogliamo consapevolmente dati di minori. Se sei un genitore e ritieni che tuo figlio abbia usato l'app, contattaci per la rimozione dei dati.</p>
+    </section>
+
+    <section>
+      <h2>8. I tuoi diritti (GDPR)</h2>
+      <p>Se sei residente nell'Unione Europea, hai diritto a:</p>
+      <ul>
+        <li>Accedere ai dati che ti riguardano</li>
+        <li>Rettificare dati inesatti</li>
+        <li>Cancellare i tuoi dati (puoi farlo direttamente dall'app tramite "Reset tutti i dati")</li>
+        <li>Limitare o opporti al trattamento</li>
+        <li>Portabilità dei dati</li>
+      </ul>
+      <p>Per esercitare i tuoi diritti, contattaci a <a href="mailto:support@speaklanguages.app">support@speaklanguages.app</a>.</p>
+    </section>
+
+    <section>
+      <h2>9. Modifiche a questa policy</h2>
+      <p>Ci riserviamo il diritto di aggiornare questa Privacy Policy. Le modifiche significative verranno comunicate tramite notifica nell'app. La data di "Ultimo aggiornamento" in cima alla pagina indica la versione corrente.</p>
+    </section>
+
+    <section>
+      <h2>10. Contatti</h2>
+      <p>Per domande sulla privacy: <a href="mailto:support@speaklanguages.app">support@speaklanguages.app</a></p>
+    </section>
+
+  </div><!-- /lang-it -->
+
+  <!-- ==================== ENGLISH ==================== -->
+  <div id="lang-en" class="lang-section">
+
+    <div class="highlight">
+      <p>📍 In short: SpeakLanguages does not collect, sell, or share your personal data with third parties for marketing. Your voice is used only for transcription and then deleted. Your progress is saved only on your device.</p>
+    </div>
+
+    <section>
+      <h2>1. Data Controller</h2>
+      <div class="card">
+        <div class="card-title"><span class="dot dot-blue"></span>Emiliano Scanzani</div>
+        <p>Email: <a href="mailto:support@speaklanguages.app">support@speaklanguages.app</a></p>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. Data We Collect and How We Use It</h2>
+
+      <div class="card">
+        <div class="card-title"><span class="dot dot-red"></span>Voice and Audio</div>
+        <p>When you tap the microphone, the app records your voice into a temporary audio file. This file is sent to Groq Whisper for speech-to-text transcription. After transcription, the audio file is <strong>automatically deleted</strong> from your device. Your voice is never stored on our servers.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span class="dot dot-yellow"></span>Conversation Messages</div>
+        <p>Messages you type or receive from AI coach James are sent to Groq to generate responses. Conversations are saved <strong>locally on your device</strong> with iOS Data Protection encryption. They are never uploaded to any external server.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span class="dot dot-blue"></span>Text-to-Speech (Premium only)</div>
+        <p>If you are a Premium subscriber, James's responses are sent to OpenAI for voice synthesis. Text is processed in real time and not stored by OpenAI per their terms of service.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span class="dot dot-green"></span>Local Usage Data</div>
+        <p>The app saves locally on your device: your name, English level, day streak, learned words, grammar corrections, and preferences (audio speed, notification times). This data is never transmitted outside your device.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-title"><span class="dot dot-green"></span>In-App Purchases</div>
+        <p>Premium subscriptions are managed entirely by Apple via the App Store. We do not receive or store payment data. <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's Privacy Policy</a> applies to your purchases.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. Third-Party Services</h2>
+      <table>
+        <tr>
+          <th>Service</th>
+          <th>Purpose</th>
+          <th>Data Transmitted</th>
+          <th>Privacy Policy</th>
+        </tr>
+        <tr>
+          <td><strong>Groq</strong></td>
+          <td>Speech transcription (Whisper) and AI responses (LLaMA)</td>
+          <td>Audio recordings, conversation text</td>
+          <td><a href="https://groq.com/privacy-policy/" target="_blank">groq.com/privacy-policy</a></td>
+        </tr>
+        <tr>
+          <td><strong>OpenAI</strong></td>
+          <td>Text-to-speech synthesis (Premium only)</td>
+          <td>James's response text</td>
+          <td><a href="https://openai.com/policies/privacy-policy" target="_blank">openai.com/policies/privacy-policy</a></td>
+        </tr>
+        <tr>
+          <td><strong>Apple StoreKit</strong></td>
+          <td>Subscription management</td>
+          <td>None (handled by Apple)</td>
+          <td><a href="https://www.apple.com/legal/privacy/" target="_blank">apple.com/legal/privacy</a></td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>4. Permissions Requested</h2>
+      <div class="card">
+        <div class="card-title"><span class="dot dot-red"></span>Microphone</div>
+        <p>Required to record your voice during conversations. You can revoke this at any time via iOS Settings → Privacy → Microphone → SpeakLanguages.</p>
+      </div>
+      <div class="card">
+        <div class="card-title"><span class="dot dot-blue"></span>Notifications</div>
+        <p>Optional. Used only if you enable study reminders. You can disable them via iOS Settings → Notifications → SpeakLanguages.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Data Retention and Deletion</h2>
+      <ul>
+        <li><strong>Audio files:</strong> deleted immediately after transcription.</li>
+        <li><strong>Conversations and progress:</strong> stored locally until you use the in-app reset or uninstall SpeakLanguages.</li>
+        <li><strong>Data at Groq/OpenAI:</strong> subject to their respective data retention policies. Groq does not use your data to train models by default.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>6. Security</h2>
+      <p>Local data is protected by iOS hardware encryption (NSFileProtectionComplete): when your device is locked, data is inaccessible. Communication with Groq and OpenAI uses encrypted HTTPS connections.</p>
+    </section>
+
+    <section>
+      <h2>7. Children's Privacy</h2>
+      <p>SpeakLanguages is not directed to children under 13. We do not knowingly collect data from minors. If you are a parent and believe your child has used the app, contact us for data removal.</p>
+    </section>
+
+    <section>
+      <h2>8. Your Rights (GDPR)</h2>
+      <p>If you are an EU resident, you have the right to:</p>
+      <ul>
+        <li>Access your personal data</li>
+        <li>Correct inaccurate data</li>
+        <li>Delete your data (use "Reset all data" in the app)</li>
+        <li>Restrict or object to processing</li>
+        <li>Data portability</li>
+      </ul>
+      <p>To exercise your rights, contact us at <a href="mailto:support@speaklanguages.app">support@speaklanguages.app</a>.</p>
+    </section>
+
+    <section>
+      <h2>9. Changes to This Policy</h2>
+      <p>We reserve the right to update this Privacy Policy. Significant changes will be communicated via an in-app notification. The "Last updated" date at the top of this page indicates the current version.</p>
+    </section>
+
+    <section>
+      <h2>10. Contact</h2>
+      <p>For privacy questions: <a href="mailto:support@speaklanguages.app">support@speaklanguages.app</a></p>
+    </section>
+
+  </div><!-- /lang-en -->
+
+  <footer>
+    <p>© 2026 SpeakLanguages · Emiliano Scanzani · <a href="mailto:support@speaklanguages.app">support@speaklanguages.app</a></p>
+  </footer>
+
+</div>
+
+<script>
+  function switchLang(lang) {
+    document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('visible'));
+    document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('lang-' + lang).classList.add('visible');
+    event.target.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
